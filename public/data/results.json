@@ -1,82 +1,22 @@
 {
-  "lastUpdated": "2026-12-20T08:04:30.203Z",
+  "lastUpdated": "2026-12-22T08:56:28.200Z",
   "totalSites": 31,
-  "sitesWithBanners": 18,
-  "totalBanners": 59,
+  "sitesWithBanners": 16,
+  "totalBanners": 48,
   "sites": [
     {
       "siteName": "Polo Digital 10",
       "siteUrl": "https://www.polodigital10.com",
-      "status": "found",
-      "bannersFound": 2,
-      "screenshots": [
-        {
-          "url": "https://www.polodigital10.com",
-          "image": "page_1_section_1_1797753107870.png",
-          "matches": [
-            {
-              "referenceImage": "metro-campaign.png",
-              "confidence": 0.5057212710380554,
-              "method": "multiscale"
-            },
-            {
-              "referenceImage": "obras-campaign.png",
-              "confidence": 0.5680204629898071,
-              "method": "multiscale"
-            }
-          ]
-        }
-      ]
+      "status": "not_found",
+      "bannersFound": 0,
+      "screenshots": []
     },
     {
       "siteName": "Neyba Informativo",
       "siteUrl": "https://www.neybainformativo.net",
-      "status": "found",
-      "bannersFound": 6,
-      "screenshots": [
-        {
-          "url": "https://www.neybainformativo.net",
-          "image": "page_1_section_1_1797753125778.png",
-          "matches": [
-            {
-              "referenceImage": "metro-campaign.png",
-              "confidence": 0.5122784972190857,
-              "method": "multiscale"
-            },
-            {
-              "referenceImage": "obras-campaign.png",
-              "confidence": 0.5705578327178955,
-              "method": "multiscale"
-            },
-            {
-              "referenceImage": "policia-campaign.png",
-              "confidence": 0.46012866497039795,
-              "method": "multiscale"
-            }
-          ]
-        },
-        {
-          "url": "https://www.neybainformativo.net/",
-          "image": "page_2_section_1_1797753140858.png",
-          "matches": [
-            {
-              "referenceImage": "metro-campaign.png",
-              "confidence": 0.5122784972190857,
-              "method": "multiscale"
-            },
-            {
-              "referenceImage": "obras-campaign.png",
-              "confidence": 0.5705578327178955,
-              "method": "multiscale"
-            },
-            {
-              "referenceImage": "policia-campaign.png",
-              "confidence": 0.46012866497039795,
-              "method": "multiscale"
-            }
-          ]
-        }
-      ]
+      "status": "not_found",
+      "bannersFound": 0,
+      "screenshots": []
     },
     {
       "siteName": "Diario Altagraciano",
@@ -93,16 +33,16 @@
       "screenshots": [
         {
           "url": "https://www.notidigitalrd.com.do",
-          "image": "page_1_section_1_1797753163972.png",
+          "image": "page_1_section_1_1797929164224.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
-              "confidence": 0.5371865630149841,
+              "confidence": 0.5680941939353943,
               "method": "multiscale"
             },
             {
               "referenceImage": "obras-campaign.png",
-              "confidence": 0.5686302781105042,
+              "confidence": 0.5731180906295776,
               "method": "multiscale"
             }
           ]
@@ -113,36 +53,20 @@
       "siteName": "La Voz de San Juan",
       "siteUrl": "https://www.lavozdesanjuan.net",
       "status": "found",
-      "bannersFound": 4,
+      "bannersFound": 2,
       "screenshots": [
         {
-          "url": "https://www.lavozdesanjuan.net",
-          "image": "page_1_section_1_1797753179707.png",
-          "matches": [
-            {
-              "referenceImage": "metro-campaign.png",
-              "confidence": 0.5449480414390564,
-              "method": "multiscale"
-            },
-            {
-              "referenceImage": "obras-campaign.png",
-              "confidence": 0.5816613435745239,
-              "method": "multiscale"
-            }
-          ]
-        },
-        {
           "url": "https://www.lavozdesanjuan.net/",
-          "image": "page_2_section_1_1797753195480.png",
+          "image": "page_2_section_1_1797929185625.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
-              "confidence": 0.5449480414390564,
+              "confidence": 0.5372166633605957,
               "method": "multiscale"
             },
             {
               "referenceImage": "obras-campaign.png",
-              "confidence": 0.5816613435745239,
+              "confidence": 0.5797129273414612,
               "method": "multiscale"
             }
           ]
@@ -157,16 +81,16 @@
       "screenshots": [
         {
           "url": "https://www.despiertaelsur.com",
-          "image": "page_1_section_1_1797753212538.png",
+          "image": "page_1_section_1_1797929203132.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
-              "confidence": 0.5284841060638428,
+              "confidence": 0.552324116230011,
               "method": "multiscale"
             },
             {
               "referenceImage": "obras-campaign.png",
-              "confidence": 0.5949326753616333,
+              "confidence": 0.6011943817138672,
               "method": "multiscale"
             },
             {
@@ -182,25 +106,20 @@
       "siteName": "El Jacaguero",
       "siteUrl": "https://www.eljacaguero.com.do",
       "status": "found",
-      "bannersFound": 3,
+      "bannersFound": 2,
       "screenshots": [
         {
           "url": "https://www.eljacaguero.com.do",
-          "image": "page_1_section_1_1797753227949.png",
+          "image": "page_1_section_1_1797929218500.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
-              "confidence": 0.5109863877296448,
+              "confidence": 0.5038516521453857,
               "method": "multiscale"
             },
             {
               "referenceImage": "obras-campaign.png",
-              "confidence": 0.5628225803375244,
-              "method": "multiscale"
-            },
-            {
-              "referenceImage": "policia-campaign.png",
-              "confidence": 0.4643096625804901,
+              "confidence": 0.5545146465301514,
               "method": "multiscale"
             }
           ]
@@ -211,20 +130,25 @@
       "siteName": "Caribbean Digital",
       "siteUrl": "https://www.caribbeandigital.net",
       "status": "found",
-      "bannersFound": 2,
+      "bannersFound": 3,
       "screenshots": [
         {
           "url": "https://www.caribbeandigital.net",
-          "image": "page_1_section_1_1797753254393.png",
+          "image": "page_1_section_1_1797929244585.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
-              "confidence": 0.5353942513465881,
+              "confidence": 0.5557444095611572,
               "method": "multiscale"
             },
             {
               "referenceImage": "obras-campaign.png",
-              "confidence": 0.5910133719444275,
+              "confidence": 0.5963271260261536,
+              "method": "multiscale"
+            },
+            {
+              "referenceImage": "policia-campaign.png",
+              "confidence": 0.4649534225463867,
               "method": "multiscale"
             }
           ]
@@ -239,32 +163,32 @@
       "screenshots": [
         {
           "url": "https://noticiasbrevesjazb.com",
-          "image": "page_1_section_1_1797753273071.png",
+          "image": "page_1_section_1_1797929262971.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
-              "confidence": 0.5529505014419556,
+              "confidence": 0.5264797210693359,
               "method": "multiscale"
             },
             {
               "referenceImage": "obras-campaign.png",
-              "confidence": 0.5940208435058594,
+              "confidence": 0.5898721814155579,
               "method": "multiscale"
             }
           ]
         },
         {
-          "url": "https://noticiasbrevesjazb.com/google-impone-limite-busqueda-anonima-pide-sesion-cuarta/",
-          "image": "page_2_section_1_1797753291896.png",
+          "url": "https://noticiasbrevesjazb.com/muerte-bajo-custodia-ice-ricardo-rojas-morales-fallece/",
+          "image": "page_2_section_1_1797929282413.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
-              "confidence": 0.4660596549510956,
+              "confidence": 0.5280561447143555,
               "method": "multiscale"
             },
             {
               "referenceImage": "obras-campaign.png",
-              "confidence": 0.5469231009483337,
+              "confidence": 0.5510604381561279,
               "method": "multiscale"
             }
           ]
@@ -328,32 +252,32 @@
       "screenshots": [
         {
           "url": "https://expresodigital.com.do",
-          "image": "page_1_section_1_1797753545948.png",
+          "image": "page_1_section_1_1797929539028.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
-              "confidence": 0.5494626760482788,
+              "confidence": 0.5421504378318787,
               "method": "multiscale"
             },
             {
               "referenceImage": "obras-campaign.png",
-              "confidence": 0.5706048011779785,
+              "confidence": 0.5974982976913452,
               "method": "multiscale"
             }
           ]
         },
         {
-          "url": "https://expresodigital.com.do/senadores-franceses-visitan-la-dncd-para-fortalecer-cooperacion-contra-el-narcotrafico/",
-          "image": "page_2_section_1_1797753565427.png",
+          "url": "https://expresodigital.com.do/proindustria-presenta-balance-de-2026-con-avances-en-desarrollo-industrial-y-competitividad/",
+          "image": "page_2_section_1_1797929558491.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
-              "confidence": 0.5212118625640869,
+              "confidence": 0.5417712330818176,
               "method": "multiscale"
             },
             {
               "referenceImage": "obras-campaign.png",
-              "confidence": 0.5786385536193848,
+              "confidence": 0.5756183862686157,
               "method": "multiscale"
             }
           ]
@@ -375,7 +299,7 @@
       "screenshots": [
         {
           "url": "https://revistabusiness.com.do",
-          "image": "page_1_section_1_1797753651405.png",
+          "image": "page_1_section_1_1797929580544.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
@@ -391,16 +315,16 @@
         },
         {
           "url": "https://revistabusiness.com.do/ediciones/",
-          "image": "page_2_section_1_1797753669830.png",
+          "image": "page_2_section_1_1797929599011.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
-              "confidence": 0.5128684043884277,
+              "confidence": 0.5128576159477234,
               "method": "multiscale"
             },
             {
               "referenceImage": "obras-campaign.png",
-              "confidence": 0.5404098629951477,
+              "confidence": 0.5404175519943237,
               "method": "multiscale"
             }
           ]
@@ -422,11 +346,11 @@
       "screenshots": [
         {
           "url": "https://elpregonerord.com",
-          "image": "page_1_section_1_1797753684172.png",
+          "image": "page_1_section_1_1797929613430.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
-              "confidence": 0.5387930870056152,
+              "confidence": 0.5372782945632935,
               "method": "multiscale"
             },
             {
@@ -436,18 +360,18 @@
             },
             {
               "referenceImage": "policia-campaign.png",
-              "confidence": 0.46089228987693787,
+              "confidence": 0.46088317036628723,
               "method": "multiscale"
             }
           ]
         },
         {
           "url": "https://elpregonerord.com/",
-          "image": "page_2_section_1_1797753702134.png",
+          "image": "page_2_section_1_1797929631317.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
-              "confidence": 0.5387930870056152,
+              "confidence": 0.5372782945632935,
               "method": "multiscale"
             },
             {
@@ -457,7 +381,7 @@
             },
             {
               "referenceImage": "policia-campaign.png",
-              "confidence": 0.4608927071094513,
+              "confidence": 0.4608840048313141,
               "method": "multiscale"
             }
           ]
@@ -472,7 +396,7 @@
       "screenshots": [
         {
           "url": "https://diarionoticiosord.com",
-          "image": "page_1_section_1_1797753720550.png",
+          "image": "page_1_section_1_1797929649840.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
@@ -488,7 +412,7 @@
         },
         {
           "url": "https://www.diarionoticiosord.com/",
-          "image": "page_2_section_1_1797753736144.png",
+          "image": "page_2_section_1_1797929665638.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
@@ -519,7 +443,7 @@
       "screenshots": [
         {
           "url": "https://fuentenoticias.com",
-          "image": "page_1_section_1_1797753753941.png",
+          "image": "page_1_section_1_1797929683656.png",
           "matches": [
             {
               "referenceImage": "obras-campaign.png",
@@ -538,7 +462,7 @@
       "screenshots": [
         {
           "url": "https://www.notiimpacto.com.do",
-          "image": "page_1_section_1_1797753763758.png",
+          "image": "page_1_section_1_1797929692265.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
@@ -554,7 +478,7 @@
         },
         {
           "url": "https://www.notiimpacto.com.do/",
-          "image": "page_2_section_1_1797753779044.png",
+          "image": "page_2_section_1_1797929707311.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
@@ -578,7 +502,7 @@
       "screenshots": [
         {
           "url": "https://rd24horas.com",
-          "image": "page_1_section_1_1797753796767.png",
+          "image": "page_1_section_1_1797929724839.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
@@ -594,7 +518,7 @@
         },
         {
           "url": "https://rd24horas.com/",
-          "image": "page_2_section_1_1797753810500.png",
+          "image": "page_2_section_1_1797929738460.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
@@ -618,7 +542,7 @@
       "screenshots": [
         {
           "url": "https://pinceldigital.do",
-          "image": "page_1_section_1_1797753823363.png",
+          "image": "page_1_section_1_1797929751347.png",
           "matches": [
             {
               "referenceImage": "obras-campaign.png",
@@ -633,36 +557,25 @@
       "siteName": "Imparcial RD",
       "siteUrl": "https://www.imparcialrd.com",
       "status": "found",
-      "bannersFound": 4,
+      "bannersFound": 3,
       "screenshots": [
         {
-          "url": "https://www.imparcialrd.com",
-          "image": "page_1_section_1_1797753828998.png",
-          "matches": [
-            {
-              "referenceImage": "metro-campaign.png",
-              "confidence": 0.5471316576004028,
-              "method": "multiscale"
-            },
-            {
-              "referenceImage": "obras-campaign.png",
-              "confidence": 0.587283194065094,
-              "method": "multiscale"
-            }
-          ]
-        },
-        {
           "url": "https://www.imparcialrd.com/",
-          "image": "page_2_section_1_1797753844135.png",
+          "image": "page_2_section_1_1797929761339.png",
           "matches": [
             {
               "referenceImage": "metro-campaign.png",
-              "confidence": 0.5471316576004028,
+              "confidence": 0.5308000445365906,
               "method": "multiscale"
             },
             {
               "referenceImage": "obras-campaign.png",
-              "confidence": 0.587283194065094,
+              "confidence": 0.5759636759757996,
+              "method": "multiscale"
+            },
+            {
+              "referenceImage": "policia-campaign.png",
+              "confidence": 0.45241954922676086,
               "method": "multiscale"
             }
           ]
@@ -691,7 +604,7 @@
       "screenshots": [
         {
           "url": "https://eldiario.do",
-          "image": "page_1_section_1_1797753868155.png",
+          "image": "page_1_section_1_1797929785460.png",
           "matches": [
             {
               "referenceImage": "obras-campaign.png",
